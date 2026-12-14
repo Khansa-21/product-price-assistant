@@ -57,25 +57,20 @@ not make Gemini API requests or require an API key:
 python -m unittest
 ```
 
-## Publish on GitHub
+## GitHub
 
-Before publishing, confirm that `GEMINI_API_KEY` is not present in any file or
-commit. The `.gitignore` excludes local environment files and Python caches.
-
-1. Create an empty repository on GitHub (do not initialize it with a README).
-2. From this project directory, replace `<YOUR-USERNAME>` below with your GitHub
-   username and run:
+This project is published at
+[github.com/Khansa-21/product-price-assistant](https://github.com/Khansa-21/product-price-assistant).
+To publish later changes from this project directory, first check that no API
+key or other secret is included, then run:
 
 ```powershell
-git init
 git add .
-git commit -m "Complete tool-using product assistant"
-git branch -M main
-git remote add origin https://github.com/<YOUR-USERNAME>/product-price-assistant.git
-git push -u origin main
+git commit -m "Describe your changes"
+git push
 ```
 
-3. Open the repository page and confirm the README and source files are visible.
-4. Run the program locally with your API key before describing a live API demo.
-   The automated tests mock the model, so they verify the tool loop without
-   proving that a Gemini API request succeeds for your account.
+The `.gitignore` excludes local environment files and Python caches. Never
+commit your `GEMINI_API_KEY`. The automated tests mock the model and do not
+make API requests; run the program locally with your key to verify live Gemini
+access before describing a live API demo.
