@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Notebook",
+    "price": 4.5,
+    "currency": "USD"
+  },
+  {
+    "name": "Desk Lamp",
+    "price": 24.99,
+    "currency": "USD"
+  },
+  {
+    "name": "Water Bottle",
+    "price": 12.0,
+    "currency": "USD"
+  }
+]
